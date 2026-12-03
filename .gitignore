@@ -1,5 +1,3 @@
 /vendor
 .htaccess
 config.php
-config.bat
-node_modules
